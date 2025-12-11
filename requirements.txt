@@ -1,0 +1,4 @@
+mcp>=1.0.0
+
+fastapi
+pymssql>=2.2.7
